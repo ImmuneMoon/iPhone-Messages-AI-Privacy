@@ -71,8 +71,8 @@ ChatGPT is a separate service from OpenAI that Apple Intelligence can pass reque
 
 **To turn it off:**
 
-1. Open **Settings** and tap **Siri** (called **Apple Intelligence & Siri** on some versions).
-2. Tap **ChatGPT**, then turn off **Use ChatGPT**.
+1. Open **Settings** and tap **Siri** (called **Apple Intelligence & Siri** on some versions). **Settings** is the grey gear icon on your Home Screen. If you can't find it, swipe down from the middle of the Home Screen, type `Settings`, and tap it. Scroll down the list to find **Siri**.
+2. Tap **ChatGPT**, then turn off **Use ChatGPT**. The switch turns from green to grey when it's off.
 3. To stop Siri suggesting ChatGPT, also turn off **Setup Prompts**.
 
 On iOS 27 with the new **Siri AI (Beta)**, it's **Settings** ▸ **Siri** ▸ **Extensions** ▸ **ChatGPT** ▸ **Use Extension**.
@@ -85,7 +85,7 @@ If you keep ChatGPT on, check that **Confirm Requests** stays on, so you're aske
 
 Siri can learn how you use each app, to make suggestions. Apple's instructions use the Health app as their example:
 
-1. Open **Settings**, scroll down and tap **Apps**, then tap the app.
+1. Open **Settings**, scroll down and tap **Apps**, then tap the app. **Apps** is near the bottom of Settings. The apps are listed A to Z; find **Messages** by its name, or type it in the search box at the top of the list.
 2. Tap **Siri** or **Apple Intelligence & Siri**.
 3. Turn **Learn from this App** off.
 
@@ -95,7 +95,7 @@ To do the same for Messages, tap **Messages** in step 1. Apple's page only shows
 
 ## 4. What You Share With Apple
 
-Both of these settings are in the same place: **Settings** ▸ **Privacy & Security** ▸ **Analytics & Improvements**.
+Both of these settings are in the same place: **Settings** ▸ **Privacy & Security** ▸ **Analytics & Improvements**. Open **Settings** (the grey gear icon), scroll down and tap **Privacy & Security**, then scroll to the bottom of that page and tap **Analytics & Improvements**.
 
 ### 4.1 Improve Siri & Apple Intelligence
 
@@ -125,20 +125,22 @@ This is the setting with the biggest effect on who could read your messages.
 | **Messages in iCloud on, iCloud Backup off** | **No.** Messages in iCloud is end-to-end encrypted, and Apple doesn't store its key |
 | **Advanced Data Protection on** | **No.** Messages in iCloud and iCloud Backup are both end-to-end encrypted |
 
+To turn off iCloud Backup: open **Settings**, tap your **name** at the top, tap **iCloud**, then **iCloud Backup**, and turn off **Back Up This iPhone** (unsure of the labels on older iOS versions).
+
 ### 5.1 Turn on Advanced Data Protection
 
 **Advanced Data Protection** extends end-to-end encryption to most of your iCloud data. Apple says it raises the number of protected data categories from 15 to 25, including iCloud Backup.
 
 **Before you start:**
-- Your Apple Account needs **two-factor authentication**, and your iPhone needs a **passcode**.
+- Your Apple Account needs **two-factor authentication**, and your iPhone needs a **passcode**. To check two-factor authentication: open **Settings**, tap your **name**, then **Sign-In & Security** (unsure; older versions call it **Password & Security**), and look for **Two-Factor Authentication: On**.
 - All your devices need recent software. For iPhone, that's **iOS 16.2 or later**.
 - Child accounts and Managed Apple Accounts can't use it.
 
 **Turn it on:**
 
-1. Open **Settings**, tap your **name**, then tap **iCloud**.
+1. Open **Settings**, tap your **name**, then tap **iCloud**. Your name is at the very top of Settings.
 2. Scroll down, tap **Advanced Data Protection**, then **Turn on Advanced Data Protection**.
-3. Follow the steps to set up a **recovery contact** or a **recovery key**, a 28-character code.
+3. Follow the steps to set up a **recovery contact** or a **recovery key**, a 28-character code. If you choose a recovery key, the iPhone shows it once and then asks you to type it back in to prove you saved it (unsure of the exact screens). Write it on paper while it's on screen, and don't tap **Continue** until you've checked every character. Don't keep it as a screenshot or note on the phone: if you took a screenshot, delete it in **Photos**, then delete it again from the **Recently Deleted** album (unsure of where that album sits on your iOS version).
 
 **Before you turn it on:**
 - **Keep your recovery key safe.** Apple can't recover your data for you once it's on.
